@@ -19,7 +19,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 @app.get("/api/automation/story-version")
 def story_version():
-    from .story_almanac import PHOTO_TRIAL_DESIGN, PHOTO_TRIAL_END, PHOTO_TRIAL_START
+    from .story_almanac import (
+        PHOTO_DAILY_DESIGN, PHOTO_DAILY_START, PHOTO_ROTATION_DAYS,
+        PHOTO_TRIAL_DESIGN, PHOTO_TRIAL_END, PHOTO_TRIAL_START,
+    )
     from .story_program import (
         HOROSCOPE_CLEAR_START as HOROSCOPE_COPY_START,
         HOROSCOPE_CLEAR_VERSION as HOROSCOPE_COPY_VERSION,
@@ -35,6 +38,9 @@ def story_version():
             "almanac_photo_trial": {"design": PHOTO_TRIAL_DESIGN,
                                     "start_jst": PHOTO_TRIAL_START.isoformat(),
                                     "end_jst": PHOTO_TRIAL_END.isoformat()},
+            "almanac_photo": {"design": PHOTO_DAILY_DESIGN,
+                              "effective_from_jst": PHOTO_DAILY_START.isoformat(),
+                              "rotation_days": PHOTO_ROTATION_DAYS},
             "publishing_schedule": {"effective_from_jst": MORNING_ONLY_START.isoformat(),
                                     "slots_jst": {"morning": "04:00"}},
             "editorial_stock": editorial_stock()}

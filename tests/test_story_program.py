@@ -101,3 +101,21 @@ def test_stopped_slots_never_generate_or_publish(monkeypatch, tmp_path, slot, fo
     with pytest.raises(ValueError, match="Only the 04:00 almanac"):
         automation.run_story_slot("2026-11-11", slot=slot, force=force, generated_root=tmp_path)
     assert list(tmp_path.iterdir()) == []
+
+
+@pytest.mark.parametrize("target", ["2026-11-27", "2026-12-17", "2027-01-11"])
+def test_daily_almanac_keeps_the_photo_after_the_trial(monkeypatch, tmp_path, target):
+    from PIL import Image, ImageChops, ImageStat
+    from backend.story_almanac import PHOTO_DAILY_DESIGN, PHOTO_TRIAL_ASSETS
+
+    monkeypatch.setattr(automation, "build_daily_sky",
+                        lambda day, **kwargs: sky(day))
+    monkeypatch.setattr(automation, "InstagramPublisher",
+                        lambda: pytest.fail("Preview must not contact Instagram"))
+    result = automation.run_story_slot(target, slot="morning", dry_run=True, generated_root=tmp_path)
+    check = result["content"]["render_check"]
+    assert result["quality_check"]["passed"]
+    assert check["design"] == PHOTO_DAILY_DESIGN
+    with Image.open(result["asset_file"]) as rendered, Image.open(PHOTO_TRIAL_ASSETS / check["photo_asset"]) as photo:
+        difference = ImageChops.difference(rendered.crop((404, 337, 986, 617)), photo)
+        assert max(ImageStat.Stat(difference).mean) < 3
