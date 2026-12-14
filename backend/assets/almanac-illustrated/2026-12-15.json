@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-15",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "001ba07b09f7b688228d7bf66729a069eaabf4f846f99331f8f55f4ad71d6591",
+  "art_sha256": "7bca8627aba4794591256ed94ed9a4517908c099a3596469830422f25f3c2dd2",
+  "moon": {
+    "event": "上弦",
+    "date": "2026-12-17",
+    "jst": "14:43",
+    "days": 2,
+    "heading": [
+      "上弦の月まで",
+      "あと2日"
+    ],
+    "time_label": "14時43分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "水瓶座",
+    "moon_line": "月は水瓶座から、13:36ごろ魚座へ。",
+    "illumination": 26.8,
+    "planets": [
+      "月",
+      "木星"
+    ],
+    "aspect": "オポジション"
+  },
+  "calendar": "旧暦 11月7日　大安",
+  "headline": "今日は、寄り道日和。",
+  "reading": [
+    "「広がり」を表す木星が、好奇心をくすぐります。",
+    "帰る時間だけ決めて、あとは気の向くままに。"
+  ],
+  "season": "大雪（たいせつ）の七十二候",
+  "season_lines": [
+    "今は「熊蟄穴（くまあなにこもる）」。",
+    "熊が巣穴で冬ごもりを始める頃です。"
+  ],
+  "action": "帰り道、ひとつ手前の角を曲がってみる。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 41
+  }
+}

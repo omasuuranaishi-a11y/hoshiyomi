@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-23",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "a053715a0c535e207a2dff06bfef47d14f9c7adb9e42ce3b951cad1960d8b35c",
+  "art_sha256": "f25cfcc44b1f1f68671eaa2a6cbca8090fb6d3af10266c8b150aa016bf0ace0a",
+  "moon": {
+    "event": "満月",
+    "date": "2026-12-24",
+    "jst": "10:28",
+    "days": 1,
+    "heading": [
+      "満月まで",
+      "あと1日"
+    ],
+    "time_label": "10時28分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "双子座",
+    "moon_line": "月は一日を通して双子座にいます。",
+    "illumination": 97.5,
+    "planets": [
+      "月",
+      "火星"
+    ],
+    "aspect": "スクエア"
+  },
+  "calendar": "旧暦 11月15日　先勝",
+  "headline": "贈り物に、短い手紙を。",
+  "reading": [
+    "火星の勢いで、言葉が先に出やすい朝。",
+    "渡したい気持ちを、一行の手紙にしてみて。"
+  ],
+  "season": "冬至の初候　乃東生",
+  "season_lines": [
+    "「なつかれくさしょうず」と読みます。",
+    "冬の土に、ウツボグサが芽を出す頃です。"
+  ],
+  "action": "包み紙の中に、あの日のお礼も。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

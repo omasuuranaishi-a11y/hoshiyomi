@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-25",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "006b6c16aa41efab5bfae5a33cfa2cd36da479634bf1428f2ca19d53e3683162",
+  "art_sha256": "1f7db9f23b6eacd7b10bd3fcd657b2a3c29db28309b1f139c1ba91f0cca79a5d",
+  "moon": {
+    "event": "下弦",
+    "date": "2026-12-31",
+    "jst": "03:59",
+    "days": 6,
+    "heading": [
+      "下弦の月まで",
+      "あと6日"
+    ],
+    "time_label": "3時59分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "蟹座",
+    "moon_line": "月は一日を通して蟹座にいます。",
+    "illumination": 99.2,
+    "planets": [
+      "月",
+      "金星"
+    ],
+    "aspect": "トライン"
+  },
+  "calendar": "旧暦 11月17日　先負",
+  "headline": "クリスマスの朝、リボンをほどく。",
+  "reading": [
+    "蟹座の月と、喜びを表す金星が調和する朝。",
+    "焼き菓子を分け合うひとときが、心に残りそう。"
+  ],
+  "season": "ツリーのてっぺんの星",
+  "season_lines": [
+    "あの飾りは「ベツレヘムの星」。",
+    "聖書の物語で、東方の博士たちを導いた星です。"
+  ],
+  "action": "「一緒にお茶にしよう」も、贈り物。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

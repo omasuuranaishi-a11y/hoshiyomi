@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-27",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "fe0d61a8bfe6d1e23914fdd05b7c0b9c9136a9d3def712b3d727c2a13bea8c76",
+  "art_sha256": "fc9fd6c05800681fb32485b43f792cc09f39af4185b4b82c3366a12b69eff8d6",
+  "moon": {
+    "event": "下弦",
+    "date": "2026-12-31",
+    "jst": "03:59",
+    "days": 4,
+    "heading": [
+      "下弦の月まで",
+      "あと4日"
+    ],
+    "time_label": "3時59分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "獅子座",
+    "moon_line": "月は一日を通して獅子座にいます。",
+    "illumination": 89.1,
+    "planets": [
+      "月",
+      "金星"
+    ],
+    "aspect": "スクエア"
+  },
+  "calendar": "旧暦 11月19日　大安",
+  "headline": "あれもこれも、の前に。",
+  "reading": [
+    "獅子座の月は、華やかなものに惹かれがち。",
+    "買い物の前に、食卓の人数を思い浮かべて。"
+  ],
+  "season": "おせちのれんこん",
+  "season_lines": [
+    "穴の向こうが見えることから、先の見通しが",
+    "よくなるようにとの願いが込められています。"
+  ],
+  "action": "食べきれる分だけ、かごに入れる。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

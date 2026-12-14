@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-17",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "9ce9d518bed6251172e300a7037b1ba128d3f8161a3651919b3a900ffeedddb4",
+  "art_sha256": "73c2743424842eeb10ad8472154ff09aa78953f8c6b3dd277c678c0436f9f5b6",
+  "moon": {
+    "event": "上弦",
+    "date": "2026-12-17",
+    "jst": "14:43",
+    "days": 0,
+    "heading": [
+      "今日は",
+      "上弦の月"
+    ],
+    "time_label": "14時43分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "魚座",
+    "moon_line": "月は一日を通して魚座にいます。",
+    "illumination": 45.5,
+    "planets": [
+      "月",
+      "水星"
+    ],
+    "aspect": "スクエア"
+  },
+  "calendar": "旧暦 11月9日　先勝",
+  "headline": "新月に決めたこと、どこまで進んだ？",
+  "reading": [
+    "月が半分まで満ちる今日は、計画を見直す節目。",
+    "手帳を開いて、できたことに丸をつけてみて。"
+  ],
+  "season": "大雪（たいせつ）の七十二候",
+  "season_lines": [
+    "今日から「さけのうおむらがる」。",
+    "鮭が群れをなして、生まれた川を上る頃です。"
+  ],
+  "action": "「いつか」の予定に、日付を入れてみる。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

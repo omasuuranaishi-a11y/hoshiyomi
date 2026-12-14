@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-03",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "4d8d3e51b430fba0ada037221d903acf7ff57348a1adb5e39d5d58a685ddbddb",
+  "art_sha256": "6b500a255f8abbd838d599844b1122190bac99323c88b205da8a60247dd4dfef",
+  "moon": {
+    "event": "新月",
+    "date": "2027-01-08",
+    "jst": "05:24",
+    "days": 5,
+    "heading": [
+      "新月まで",
+      "あと5日"
+    ],
+    "time_label": "5時24分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "蠍座",
+    "moon_line": "月は一日を通して蠍座にいます。",
+    "illumination": 21.5,
+    "planets": [
+      "月",
+      "水星"
+    ],
+    "aspect": "セクスタイル"
+  },
+  "calendar": "旧暦 11月26日　赤口",
+  "headline": "風が吹いたら、糸をゆるめて。",
+  "reading": [
+    "言葉を選ぶ水星と、蠍座の月が好相性。",
+    "久しぶりの相手には、懐かしい話から。"
+  ],
+  "season": "お正月の凧揚げ",
+  "season_lines": [
+    "竹ひごに和紙を張り、空に泳がせる和凧。",
+    "遠くからでも、糸の傾きで風が見えます。"
+  ],
+  "action": "話の続きは、相手のペースで。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

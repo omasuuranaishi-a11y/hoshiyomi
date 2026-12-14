@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-20",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "9f9537678a6f1391e804a6ba8f76b97546c4a674e73a052da6231ee544bf09bd",
+  "art_sha256": "562c1ba1412c54b87b2b0d37fb0e6f52a436e7934f581049cc66576d4eea8720",
+  "moon": {
+    "event": "満月",
+    "date": "2026-12-24",
+    "jst": "10:28",
+    "days": 4,
+    "heading": [
+      "満月まで",
+      "あと4日"
+    ],
+    "time_label": "10時28分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "牡羊座",
+    "moon_line": "月は牡羊座から、05:30ごろ牡牛座へ。",
+    "illumination": 75.9,
+    "planets": [
+      "太陽",
+      "月"
+    ],
+    "aspect": "トライン"
+  },
+  "calendar": "旧暦 11月12日　仏滅",
+  "headline": "冬の午後に、読みかけの本を。",
+  "reading": [
+    "気持ちと行動が重なりやすい日。",
+    "気になっていた本を、目次から開いてみて。"
+  ],
+  "season": "日短（ひみじか）",
+  "season_lines": [
+    "冬の昼の短さを表す季語です。",
+    "一章読み終えたら、もう窓の外は茜色。"
+  ],
+  "action": "栞を挟んだあの日の、続きを読もう。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

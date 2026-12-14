@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-14",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "ccb5cad06dbff3d43bb9c6fa818d4b3f985e4d43a1371f1819aaaa17133449a7",
+  "art_sha256": "f15cc227b8df76b7ac64b780f4db031e4fcf1df7af3d951f03028792961b5297",
+  "moon": {
+    "event": "上弦",
+    "date": "2027-01-16",
+    "jst": "05:35",
+    "days": 2,
+    "heading": [
+      "上弦の月まで",
+      "あと2日"
+    ],
+    "time_label": "5時35分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "魚座",
+    "moon_line": "月は魚座から、06:14ごろ牡羊座へ。",
+    "illumination": 29.2,
+    "planets": [
+      "月",
+      "水星"
+    ],
+    "aspect": "セクスタイル"
+  },
+  "calendar": "旧暦 12月7日　赤口",
+  "headline": "待ち合わせには、目印を。",
+  "reading": [
+    "水星が、伝えたいことを言葉にする手助けを。",
+    "行き先を伝えるときは、目印も一つ添えて。"
+  ],
+  "season": "冬の灯台",
+  "season_lines": [
+    "夕暮れの岬で、ひときわ明るく光る灯台。",
+    "光る間隔や色にも、それぞれの特徴があります。"
+  ],
+  "action": "「あの灯りの下で」なら、迷わない。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

@@ -8,7 +8,6 @@ from backend.story_quality import (
     MOBILE_BODY_MIN,
     MOBILE_SUPPORT_MIN,
     MORNING_BODY_MIN,
-    _apply_daily_palette,
     _decorate,
     _gothic_font,
     _handwritten_gothic_font,
@@ -54,7 +53,15 @@ def test_scheduled_copy_has_daily_life_and_reasoning_depth():
     for offset in range(60):
         day=date(2026,7,17)+timedelta(days=offset)
         for slot in ("morning","night","evening"):
-            report=validate_content_depth(build_slot_content(facts(day),slot))
+            content=build_slot_content(facts(day),slot)
+            if slot == "morning" and day > date(2026,9,7):
+                # This route renders the almanac directly, before the legacy depth gate.
+                assert content["content_kind"] == "almanac_20260914"
+                assert content["side_mode"] == 0 and content["scene_key"]
+                assert content["moon_sign"] in content["hint"]
+                assert content["season_note"] and content["thinking"]
+                continue
+            report=validate_content_depth(content)
             assert report["passed"]
             # Approved programs no longer reject prose based on keyword depth.
             expected_new = day >= date(2026,9,7) and (slot != "morning" or day > date(2026,9,7))
@@ -229,9 +236,14 @@ def test_daily_design_rotation_is_visually_detectable():
 
 
 def test_morning_palette_changes_are_obvious_on_a_phone():
-    base=Image.new("RGB",(1080,1920),(246,242,232))
-    days=[date(2026,7,24)+timedelta(days=i) for i in range(4)]
-    images=[_decorate(_apply_daily_palette(base,day,"morning"),day,"morning") for day in days]
+    from backend.story_illustrated import ROOT, START
+    images=[]
+    for i in range(4):
+        with Image.open(ROOT / f"{START + timedelta(days=i)}.jpg") as page:
+            # Compare the header and footer independently of the daily illustration.
+            fields = page.convert("RGB")
+            ImageDraw.Draw(fields).rectangle((0,480,1079,1472),fill=(0,0,0))
+            images.append(fields)
     for left,right in zip(images,images[1:]):
         difference=ImageChops.difference(left,right)
         assert difference.getbbox() is not None
@@ -242,12 +254,15 @@ def test_morning_palette_changes_are_obvious_on_a_phone():
         changed=sum(histogram[12:])/(1080*1920)
         assert changed>0.08
 
-def test_workflow_schedules_three_programs_with_three_chances_each():
+def test_workflow_schedules_only_morning_with_three_chances():
     workflow=(Path(__file__).parents[1]/".github/workflows/daily-instagram-story.yml").read_text(encoding="utf-8")
     schedule_block=workflow.split("workflow_dispatch:",1)[0]
-    assert workflow.count('cron:')==9
-    for cron in ('43 16 * * *','31 17 * * *','19 18 * * *','55 19 * * *','10 20 * * *','25 20 * * *','55 7 * * *','10 8 * * *','25 8 * * *'):
+    assert workflow.count('cron:')==3
+    for cron in ('43 16 * * *','31 17 * * *','19 18 * * *'):
         assert cron in schedule_block
+    for removed in ('55 19 * * *','10 20 * * *','25 20 * * *','55 7 * * *','10 8 * * *','25 8 * * *'):
+        assert removed not in schedule_block
+    assert '"2026-11-10" ] && [ "${SLOT}" != "morning" ] && [ "${DRY_RUN}" != "true" ]' in workflow
     for removed in ('43 17 * * *','31 18 * * *','19 19 * * *','55 20 * * *','10 21 * * *','25 21 * * *'):
         assert removed not in schedule_block
     assert 'PUBLISH_AT="04:00"' in workflow
@@ -257,6 +272,9 @@ def test_workflow_schedules_three_programs_with_three_chances_each():
     assert 'sleep "${FINAL_WAIT}"' in workflow
     post_command = workflow.split('curl --fail-with-body')[1].split('> story-response.json')[0]
     assert '--retry' not in post_command
+    retry_block = workflow.split("RETRY_OPTIONS=()",1)[1].split('fi',1)[0]
+    assert 'if [ "${DRY_RUN}" = "true" ]; then' in retry_block
+    assert retry_block.index('if [') < retry_block.index('RETRY_OPTIONS=(--retry')
     assert '2026-09-08' in workflow
     assert 'wait_until_slot:' in workflow and 'dry_run:' in workflow
     assert "inputs.dry_run != true" in workflow

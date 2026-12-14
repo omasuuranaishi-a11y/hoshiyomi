@@ -75,6 +75,10 @@ def _daily_quote(moon:str,day:date)->str:
     return quotes[day.timetuple().tm_yday%len(quotes)]
 
 def render_almanac(content:dict,day:date,path:str|Path)->Path:
+    from . import story_illustrated
+    if day >= story_illustrated.START:
+        return story_illustrated.render(content, day, path)
+
     dday=day.day; moon=content['moon_sign']; phase=_short_phase(content['phase']); illum=float(content['illumination'])
     aspect=content.get('aspect'); main_l,main_r=400,990
     main_c=(main_l+main_r)/2

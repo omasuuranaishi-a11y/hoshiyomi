@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-08",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "23372f4a71f4f6cdd012054a0524c09a7011d56f4419a016fea5445285b2fd4b",
+  "art_sha256": "3ff6b0743ac476078c0a0f5dfac89d6afa01a9be7e1ebe3e55681aec63b7ddd2",
+  "moon": {
+    "event": "新月",
+    "date": "2027-01-08",
+    "jst": "05:24",
+    "days": 0,
+    "heading": [
+      "今日は",
+      "新月"
+    ],
+    "time_label": "5時24分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "山羊座",
+    "moon_line": "月は一日を通して山羊座にいます。",
+    "illumination": 0,
+    "planets": [
+      "太陽",
+      "月"
+    ],
+    "aspect": "コンジャンクション"
+  },
+  "calendar": "旧暦 12月1日　赤口",
+  "headline": "新月の朝、最初の一歩を決める。",
+  "reading": [
+    "目標を形にするのが得意な山羊座の新月。",
+    "始めたいことに、日付を一つ添えてみて。"
+  ],
+  "season": "冬の星空",
+  "season_lines": [
+    "月明かりのない夜は、星を探す楽しみが。",
+    "南の空に、オリオンの三つ星が並びます。"
+  ],
+  "action": "手帳に書いた日が、始まりの日。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

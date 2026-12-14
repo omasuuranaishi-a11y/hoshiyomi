@@ -31,7 +31,9 @@ def story_version():
         editorial_stock,
     )
     from .story_delivery import DELIVERY_VERSION
-    return {"version": VERSION, "effective_from_jst": START.isoformat(),
+    from . import story_illustrated
+    return {"almanac_illustrated": story_illustrated.stock(),
+            "version": VERSION, "effective_from_jst": START.isoformat(),
             "delivery_version": DELIVERY_VERSION,
             "horoscope_copy_version": HOROSCOPE_COPY_VERSION,
             "horoscope_effective_from_jst": HOROSCOPE_COPY_START.isoformat(),

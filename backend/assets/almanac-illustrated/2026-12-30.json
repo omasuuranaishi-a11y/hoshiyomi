@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-30",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "84ab47cdc8126844f404c830088871e99ad2e3b216254e64e8bb612774712cba",
+  "art_sha256": "2bf9bb6d900fe2d673632a2090db0d1fa2786ca4d743a3221ccc700e7fee617b",
+  "moon": {
+    "event": "下弦",
+    "date": "2026-12-31",
+    "jst": "03:59",
+    "days": 1,
+    "heading": [
+      "下弦の月まで",
+      "あと1日"
+    ],
+    "time_label": "3時59分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "乙女座",
+    "moon_line": "月は乙女座から、11:27ごろ天秤座へ。",
+    "illumination": 60.6,
+    "planets": [
+      "月",
+      "金星"
+    ],
+    "aspect": "セクスタイル"
+  },
+  "calendar": "旧暦 11月22日　友引",
+  "headline": "一年を、一緒に食べたもので思い出す。",
+  "reading": [
+    "月と金星が、楽しかった記憶を呼び起こす朝。",
+    "今年いちばんおいしかった一皿は何ですか。"
+  ],
+  "season": "明日は年越しそば",
+  "season_lines": [
+    "そばの細く長い姿に、長寿の願いを重ねる説も。",
+    "ねぎや薬味をそろえておくと、明日が少し楽に。"
+  ],
+  "action": "「また食べたいね」を、来年の約束に。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

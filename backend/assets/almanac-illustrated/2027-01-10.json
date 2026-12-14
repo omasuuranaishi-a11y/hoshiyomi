@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-10",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "6397a32bbe79abacad0a9f93de6d67d539332f7cf6db911522373feaa4234b32",
+  "art_sha256": "37b9485cbe0000379230c5383e058fb9409ef85f2df3d025bc5dcf3625fa8fc5",
+  "moon": {
+    "event": "上弦",
+    "date": "2027-01-16",
+    "jst": "05:35",
+    "days": 6,
+    "heading": [
+      "上弦の月まで",
+      "あと6日"
+    ],
+    "time_label": "5時35分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "水瓶座",
+    "moon_line": "月は一日を通して水瓶座にいます。",
+    "illumination": 3.3,
+    "planets": [
+      "月",
+      "土星"
+    ],
+    "aspect": "セクスタイル"
+  },
+  "calendar": "旧暦 12月3日　友引",
+  "headline": "一度に全部、片づけなくても。",
+  "reading": [
+    "続ける力を支える土星が、月と調和する日。",
+    "あとで戻しやすいように、置き場所を一つ決めて。"
+  ],
+  "season": "小寒の次候　水泉動",
+  "season_lines": [
+    "「しみずあたたかをふくむ」と読みます。",
+    "地中の泉が、少しずつ動き始める頃です。"
+  ],
+  "action": "帰ったら、鍵を小皿に置く。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 41
+  }
+}

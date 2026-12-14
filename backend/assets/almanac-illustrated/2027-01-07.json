@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-07",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "5088504ea5a891a1de9533fe5cbb2f76fd181f6617189caf74bca7f3050d4552",
+  "art_sha256": "ac3f6d8d71213ece0cdd4626fc3a33bb5bc4bc89156a4e17469d5e2454ce8c68",
+  "moon": {
+    "event": "新月",
+    "date": "2027-01-08",
+    "jst": "05:24",
+    "days": 1,
+    "heading": [
+      "新月まで",
+      "あと1日"
+    ],
+    "time_label": "5時24分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "山羊座",
+    "moon_line": "月は一日を通して山羊座にいます。",
+    "illumination": 1,
+    "planets": [
+      "月",
+      "海王星"
+    ],
+    "aspect": "スクエア"
+  },
+  "calendar": "旧暦 11月30日　仏滅",
+  "headline": "朝の食卓に、若菜の香り。",
+  "reading": [
+    "想像を広げる海王星に、心が揺れやすい朝。",
+    "迷ったら、確かにわかることを一つ書いて。"
+  ],
+  "season": "人日（じんじつ）の節句",
+  "season_lines": [
+    "一月七日は、春の七草をお粥に入れる日。",
+    "若菜に、一年を健やかに過ごせるよう願います。"
+  ],
+  "action": "温かい一椀を、ゆっくり味わう。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-12",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "5968a81722bdda83348490e239c2f479e8c69af5923b126664b4aa9bb8400ba1",
+  "art_sha256": "74e2904120421aa0f471f237f1eb6efc1f422a255c0c60430da27736358ccdd1",
+  "moon": {
+    "event": "上弦",
+    "date": "2027-01-16",
+    "jst": "05:35",
+    "days": 4,
+    "heading": [
+      "上弦の月まで",
+      "あと4日"
+    ],
+    "time_label": "5時35分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "魚座",
+    "moon_line": "月は一日を通して魚座にいます。",
+    "illumination": 13.4,
+    "planets": [
+      "月",
+      "金星"
+    ],
+    "aspect": "スクエア"
+  },
+  "calendar": "旧暦 12月5日　仏滅",
+  "headline": "好きな色を、ひとつ選ぶ。",
+  "reading": [
+    "魚座の月は、人の好みにも敏感です。",
+    "誰かに尋ねる前に、自分の好きな方を選んで。"
+  ],
+  "season": "寒椿（かんつばき）",
+  "season_lines": [
+    "冬の木立でひときわ目を引く、紅色の花。",
+    "蜜を求めて、メジロも枝にやってきます。"
+  ],
+  "action": "今日の差し色は、椿の赤。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

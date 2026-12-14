@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-21",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "328f99049d14378a95657736e1826fe1dc1511489a20b77d26fd50b3417f111c",
+  "art_sha256": "668d52d990bbe55aedaf6de3a25fbca3d60d1a1c8b6f77fdc5da733ec8788486",
+  "moon": {
+    "event": "満月",
+    "date": "2026-12-24",
+    "jst": "10:28",
+    "days": 3,
+    "heading": [
+      "満月まで",
+      "あと3日"
+    ],
+    "time_label": "10時28分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "牡牛座",
+    "moon_line": "月は一日を通して牡牛座にいます。",
+    "illumination": 85,
+    "planets": [
+      "月",
+      "金星"
+    ],
+    "aspect": "オポジション"
+  },
+  "calendar": "旧暦 11月13日　大安",
+  "headline": "帰る時間を、先に決める。",
+  "reading": [
+    "好きなことに時間をかけたくなる牡牛座の月。",
+    "楽しみな予定のあとに、休む時間も取って。"
+  ],
+  "season": "冬至の前日",
+  "season_lines": [
+    "明日は冬至。日暮れの早いこの頃は、",
+    "帰りの電車から、家々の灯りがよく見えます。"
+  ],
+  "action": "自分との約束も、予定に入れる。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

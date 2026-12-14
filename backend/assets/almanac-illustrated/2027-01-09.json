@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-09",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "24654d80214962b3c6ff8f097c67cb2da0ff5f04982c90a648400010846493ef",
+  "art_sha256": "41c9cb46460b993037fb2c9f39d1b173363a69084fd98e4f40ff2f28e56605ca",
+  "moon": {
+    "event": "上弦",
+    "date": "2027-01-16",
+    "jst": "05:35",
+    "days": 7,
+    "heading": [
+      "上弦の月まで",
+      "あと7日"
+    ],
+    "time_label": "5時35分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "山羊座",
+    "moon_line": "月は山羊座から、07:11ごろ水瓶座へ。",
+    "illumination": 0.8,
+    "planets": [
+      "月",
+      "金星"
+    ],
+    "aspect": "セクスタイル"
+  },
+  "calendar": "旧暦 12月2日　先勝",
+  "headline": "手にしっくりくるものを。",
+  "reading": [
+    "好みを映す金星と月が、穏やかに響く朝。",
+    "毎日使う道具を、手触りで選んでみて。"
+  ],
+  "season": "湯呑みの高台（こうだい）",
+  "season_lines": [
+    "器の底にある、輪のような台のことです。",
+    "ひっくり返すと、土の色が見えることも。"
+  ],
+  "action": "好きな器で、お茶をいれる。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-28",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "1896455eb87d983f5bcae557521b63c57fea6aa4b70719238785aec50bc9675b",
+  "art_sha256": "f27f7e54391d18a1161f2df8a71c2cccc710ab3aaf0040c194ee317062bcf44d",
+  "moon": {
+    "event": "下弦",
+    "date": "2026-12-31",
+    "jst": "03:59",
+    "days": 3,
+    "heading": [
+      "下弦の月まで",
+      "あと3日"
+    ],
+    "time_label": "3時59分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "獅子座",
+    "moon_line": "月は獅子座から、07:13ごろ乙女座へ。",
+    "illumination": 80.7,
+    "planets": [
+      "月",
+      "木星"
+    ],
+    "aspect": "コンジャンクション"
+  },
+  "calendar": "旧暦 11月20日　赤口",
+  "headline": "新年を迎える、小さな支度。",
+  "reading": [
+    "木星と月が重なり、人を迎えたくなる朝。",
+    "玄関に飾るものを、一つ選んでみて。"
+  ],
+  "season": "門松は、誰のため？",
+  "season_lines": [
+    "お正月に家を訪れる年神様が迷わないように、",
+    "目印として門口に飾るといわれています。"
+  ],
+  "action": "玄関を整えて、新しい風を待つ。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

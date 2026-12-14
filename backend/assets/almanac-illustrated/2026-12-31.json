@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-31",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "1e2f17918b933bc5e5187cad2f2876ad7ad65c4fb4de2afd1fe625e3daa6962f",
+  "art_sha256": "c86b3f067f44e1ffe0409b73de7074aea3945f927b7c593f4fe67d03097bc173",
+  "moon": {
+    "event": "下弦",
+    "date": "2026-12-31",
+    "jst": "03:59",
+    "days": 0,
+    "heading": [
+      "今日は",
+      "下弦の月"
+    ],
+    "time_label": "3時59分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "天秤座",
+    "moon_line": "月は一日を通して天秤座にいます。",
+    "illumination": 50,
+    "planets": [
+      "太陽",
+      "月"
+    ],
+    "aspect": "スクエア"
+  },
+  "calendar": "旧暦 11月23日　先負",
+  "headline": "大晦日、やり残しがあってもいい。",
+  "reading": [
+    "「年内に済ませたい」と「少し休みたい」。",
+    "予定を一つ、年明けに移してみませんか。"
+  ],
+  "season": "除夜の鐘、最後の一回はいつ？",
+  "season_lines": [
+    "年内に107回、年が明けてからもう1回。",
+    "二つの年にまたがって鐘をつくお寺もあります。"
+  ],
+  "action": "今年最後の「ありがとう」は、自分にも。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

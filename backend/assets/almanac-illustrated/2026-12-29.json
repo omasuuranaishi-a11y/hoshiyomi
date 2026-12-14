@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-29",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "58e819b307cfcbb7a3378d3554dc7c1dd79626e359eeb97833906c78a7c5405a",
+  "art_sha256": "8bca0cfda7b2d1389c6d57695f7c118d828c076545481b96e0537f7d2e81f8a6",
+  "moon": {
+    "event": "下弦",
+    "date": "2026-12-31",
+    "jst": "03:59",
+    "days": 2,
+    "heading": [
+      "下弦の月まで",
+      "あと2日"
+    ],
+    "time_label": "3時59分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "乙女座",
+    "moon_line": "月は一日を通して乙女座にいます。",
+    "illumination": 71,
+    "planets": [
+      "月",
+      "火星"
+    ],
+    "aspect": "コンジャンクション"
+  },
+  "calendar": "旧暦 11月21日　先勝",
+  "headline": "風の強い日は、歩幅を小さく。",
+  "reading": [
+    "乙女座の月に、行動を促す火星が重なる朝。",
+    "気になる作業は、まず十分だけ試してみて。"
+  ],
+  "season": "冬の海の色",
+  "season_lines": [
+    "日が傾くと、波の先だけが金色に光ります。",
+    "浜に残る足跡も、夕暮れには長い影に。"
+  ],
+  "action": "ひと区切りついたら、遠くを眺める。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

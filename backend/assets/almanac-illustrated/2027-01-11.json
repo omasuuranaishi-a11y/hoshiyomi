@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-11",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "c9f5dd85c53ba2cba8b944c728a32759604af67fd1745b3b63b18eec6f85ff47",
+  "art_sha256": "a21fa7f43a58f61464026e2ebb5512d1d28d442b7d326607eb878fed9ac0c5ac",
+  "moon": {
+    "event": "上弦",
+    "date": "2027-01-16",
+    "jst": "05:35",
+    "days": 5,
+    "heading": [
+      "上弦の月まで",
+      "あと5日"
+    ],
+    "time_label": "5時35分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "水瓶座",
+    "moon_line": "月は水瓶座から、19:36ごろ魚座へ。",
+    "illumination": 7.5,
+    "planets": [
+      "月",
+      "木星"
+    ],
+    "aspect": "オポジション"
+  },
+  "calendar": "旧暦 12月4日　先負",
+  "headline": "おいしさを、分け合う日。",
+  "reading": [
+    "気前のよい木星に、つい多めに用意しそう。",
+    "食べたい量を、先にみんなに聞いてみて。"
+  ],
+  "season": "お正月の鏡開き",
+  "season_lines": [
+    "お供えした鏡餅を、お汁粉や雑煮にして頂きます。",
+    "一月十一日に行う地域が多い習わしです。"
+  ],
+  "action": "もう一杯いる？と、声をかける。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 41
+  }
+}

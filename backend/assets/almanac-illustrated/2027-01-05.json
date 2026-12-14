@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-05",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "29f9cb3bf65ca5c0a6893eff4b59ac1d46c1289f8e741444caefec430d734e27",
+  "art_sha256": "4c10692f92e09845f6d03e2fca69c9f8ca0746b787e9901c38f5883a9bb92acf",
+  "moon": {
+    "event": "新月",
+    "date": "2027-01-08",
+    "jst": "05:24",
+    "days": 3,
+    "heading": [
+      "新月まで",
+      "あと3日"
+    ],
+    "time_label": "5時24分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "射手座",
+    "moon_line": "月は一日を通して射手座にいます。",
+    "illumination": 8.1,
+    "planets": [
+      "月",
+      "火星"
+    ],
+    "aspect": "スクエア"
+  },
+  "calendar": "旧暦 11月28日　友引",
+  "headline": "急ぐ朝こそ、忘れ物にご用心。",
+  "reading": [
+    "行動を促す火星に、気持ちが急ぎやすい朝。",
+    "玄関を出る前に、鞄の中をひと目確かめて。"
+  ],
+  "season": "今夜は寒の入り",
+  "season_lines": [
+    "今夜、二十四節気の小寒を迎えます。",
+    "立春の前日までを「寒の内」と呼びます。"
+  ],
+  "action": "明日の手袋を、今夜のうちに玄関へ。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

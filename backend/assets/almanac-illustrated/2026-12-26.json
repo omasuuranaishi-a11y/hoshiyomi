@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-26",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "6bdc0b822ddf542c76b387fd515c8b7d5da14da7cd66825631cddc19abaaaa07",
+  "art_sha256": "804b4b168b88b0ff8f310707cc6d9cdaf6e6602f2de0054266157653d9ef5837",
+  "moon": {
+    "event": "下弦",
+    "date": "2026-12-31",
+    "jst": "03:59",
+    "days": 5,
+    "heading": [
+      "下弦の月まで",
+      "あと5日"
+    ],
+    "time_label": "3時59分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "蟹座",
+    "moon_line": "月は蟹座から、06:13ごろ獅子座へ。",
+    "illumination": 95.5,
+    "planets": [
+      "月",
+      "海王星"
+    ],
+    "aspect": "トライン"
+  },
+  "calendar": "旧暦 11月18日　仏滅",
+  "headline": "窓を一枚、磨く朝。",
+  "reading": [
+    "想像を膨らませる海王星と月が調和。",
+    "部屋でどう過ごしたいか、思い描いてみて。"
+  ],
+  "season": "年の瀬のすす払い",
+  "season_lines": [
+    "新しい年を迎えるために、家のすすを払う習わし。",
+    "今では年末の大掃除にも受け継がれています。"
+  ],
+  "action": "窓を拭いたら、空まで明るくなった。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 41
+  }
+}

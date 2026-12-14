@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-19",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "e606aa62964f0d7f9185c554fdbe713282872103232647258fc546833fe718a7",
+  "art_sha256": "909c70acbb992ff7a56b0f321bdff0c6e3495c197ab74a630c7d15ac6530766a",
+  "moon": {
+    "event": "満月",
+    "date": "2026-12-24",
+    "jst": "10:28",
+    "days": 5,
+    "heading": [
+      "満月まで",
+      "あと5日"
+    ],
+    "time_label": "10時28分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "牡羊座",
+    "moon_line": "月は一日を通して牡羊座にいます。",
+    "illumination": 66,
+    "planets": [
+      "月",
+      "水星"
+    ],
+    "aspect": "トライン"
+  },
+  "calendar": "旧暦 11月11日　先負",
+  "headline": "湯気の向こうで、話がほどける。",
+  "reading": [
+    "言葉をつかさどる水星と月が調和する朝。",
+    "気になっていた人に、お茶のお誘いを。"
+  ],
+  "season": "冬の季語「日向ぼこ」",
+  "season_lines": [
+    "日の当たる場所で、のんびりと暖まること。",
+    "喫茶店の窓際にも、小さな日だまりがあります。"
+  ],
+  "action": "「少し話さない？」から始まる午後。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

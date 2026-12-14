@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-22",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "c6196801c6f3d1d46cbc03d43a037b10f48339730abf0f713d4c396cabb22c2c",
+  "art_sha256": "236821701b07a3a89faad2af0305386ac1272b7913f7b6d9fd02740394981dfe",
+  "moon": {
+    "event": "満月",
+    "date": "2026-12-24",
+    "jst": "10:28",
+    "days": 2,
+    "heading": [
+      "満月まで",
+      "あと2日"
+    ],
+    "time_label": "10時28分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "牡牛座",
+    "moon_line": "月は牡牛座から、07:27ごろ双子座へ。",
+    "illumination": 92.4,
+    "planets": [
+      "月",
+      "木星"
+    ],
+    "aspect": "スクエア"
+  },
+  "calendar": "旧暦 11月14日　赤口",
+  "headline": "冬至の夜、柚子をひとつ。",
+  "reading": [
+    "木星の広がる力で、やりたいことが増えそう。",
+    "今夜いちばん楽しみにしたいことは何ですか。"
+  ],
+  "season": "二十四節気　冬至（とうじ）",
+  "season_lines": [
+    "一年のうち、昼の時間が最も短い頃です。",
+    "柚子湯に入ったり、かぼちゃを食べたりします。"
+  ],
+  "action": "今夜は柚子の香りで、一日の区切りを。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

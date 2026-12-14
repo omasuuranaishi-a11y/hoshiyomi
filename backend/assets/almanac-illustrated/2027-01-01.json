@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-01",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "4e834093398d4e7dd731de04556f4868a20c563863dc190facf9e5269cb54672",
+  "art_sha256": "b72a228cf9082096a699c993c2ed3564cf4d9b52b5a737c487b4c52e74fa531e",
+  "moon": {
+    "event": "新月",
+    "date": "2027-01-08",
+    "jst": "05:24",
+    "days": 7,
+    "heading": [
+      "新月まで",
+      "あと7日"
+    ],
+    "time_label": "5時24分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "天秤座",
+    "moon_line": "月は天秤座から、19:15ごろ蠍座へ。",
+    "illumination": 39.7,
+    "planets": [
+      "月",
+      "木星"
+    ],
+    "aspect": "セクスタイル"
+  },
+  "calendar": "旧暦 11月24日　仏滅",
+  "headline": "今年、誰と何をしよう。",
+  "reading": [
+    "人との縁を広げる木星が、月に寄り添う朝。",
+    "一緒に叶えたいことを、年始の挨拶に添えて。"
+  ],
+  "season": "元旦の初日の出",
+  "season_lines": [
+    "元旦の「旦」は、地平線の上に昇る太陽の姿。",
+    "新しい年の最初の朝を表す言葉です。"
+  ],
+  "action": "今年も一緒に、と伝えたい人がいる。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

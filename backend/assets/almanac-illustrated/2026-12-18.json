@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-18",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "fa7af7a1329085ff110b79545d35a43867a7afe0f5cfb54b6b2f2f5003615213",
+  "art_sha256": "58cb8779f93f3ecce87d3a7a31e72632a107ed60e0dbc3362c9a60dda299f315",
+  "moon": {
+    "event": "満月",
+    "date": "2026-12-24",
+    "jst": "10:28",
+    "days": 6,
+    "heading": [
+      "満月まで",
+      "あと6日"
+    ],
+    "time_label": "10時28分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "牡羊座",
+    "moon_line": "月は一日を通して牡羊座にいます。",
+    "illumination": 55.7,
+    "planets": [
+      "月",
+      "天王星"
+    ],
+    "aspect": "セクスタイル"
+  },
+  "calendar": "旧暦 11月10日　友引",
+  "headline": "冬晴れの朝、知らない道へ。",
+  "reading": [
+    "変化を好む天王星が、牡羊座の月を後押し。",
+    "出かける前に、地図で別の道を探してみて。"
+  ],
+  "season": "冬の川辺の楽しみ",
+  "season_lines": [
+    "枯れた草の穂も、低い冬の日を浴びると金色に。",
+    "風の向きが、川岸を伝って見えてきます。"
+  ],
+  "action": "いつもの町に、初めての角がある。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

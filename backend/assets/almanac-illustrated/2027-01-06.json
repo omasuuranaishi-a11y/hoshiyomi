@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-06",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "d2a6307b907e62a270f8630854038031c54d10ee47d3cff1141ac5ce708bb5b2",
+  "art_sha256": "5187bdfe71ccb1afdcfdd8b9c25dc2c444c3fbd9a7d3338ec1e5cf8771b4c210",
+  "moon": {
+    "event": "新月",
+    "date": "2027-01-08",
+    "jst": "05:24",
+    "days": 2,
+    "heading": [
+      "新月まで",
+      "あと2日"
+    ],
+    "time_label": "5時24分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "射手座",
+    "moon_line": "月は射手座から、18:17ごろ山羊座へ。",
+    "illumination": 3.7,
+    "planets": [
+      "月",
+      "木星"
+    ],
+    "aspect": "トライン"
+  },
+  "calendar": "旧暦 11月29日　先負",
+  "headline": "ひと休みも、予定のうち。",
+  "reading": [
+    "木星と月が調和し、見通しを持ちやすい日。",
+    "忙しい週ほど、先に休憩時間を決めてみて。"
+  ],
+  "season": "冬の池に来る鳥",
+  "season_lines": [
+    "冬を越すため、北から渡ってくるカモたち。",
+    "くちばしを背中の羽にうずめて休む姿も。"
+  ],
+  "action": "お昼のあと、少しだけ水辺を歩く。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-04",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "c9f9196054746ca60769470a4d991f47b44cdd19bb3c66642aaf39eccc436394",
+  "art_sha256": "c2df35f3a010a5d6874d202b3e3f457d7bafb163f1913d8fe54131ecfe76bf71",
+  "moon": {
+    "event": "新月",
+    "date": "2027-01-08",
+    "jst": "05:24",
+    "days": 4,
+    "heading": [
+      "新月まで",
+      "あと4日"
+    ],
+    "time_label": "5時24分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "蠍座",
+    "moon_line": "月は蠍座から、05:57ごろ射手座へ。",
+    "illumination": 14.1,
+    "planets": [
+      "月",
+      "金星"
+    ],
+    "aspect": "コンジャンクション"
+  },
+  "calendar": "旧暦 11月27日　先勝",
+  "headline": "ひと駅ぶんの、小さな旅。",
+  "reading": [
+    "楽しみをもたらす金星が、月に重なる朝。",
+    "車窓で見つけた景色を、誰かに教えてみて。"
+  ],
+  "season": "冬の海辺",
+  "season_lines": [
+    "低い日差しを受けて、海が銀色に輝きます。",
+    "電車の窓に、光の帯が見え隠れする季節です。"
+  ],
+  "action": "いつもの電車で、海が見える席へ。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

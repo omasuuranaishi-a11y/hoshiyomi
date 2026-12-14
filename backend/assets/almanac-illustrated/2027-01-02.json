@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-02",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "6e2186edc523f2abe5a0381d2d457b97e24c0e8ec6a88bec9651d9ca5961e5a0",
+  "art_sha256": "931dfbd89001ffe9ec4adfe9240ec66c8f1af68b86faa9474768cc5411c85280",
+  "moon": {
+    "event": "新月",
+    "date": "2027-01-08",
+    "jst": "05:24",
+    "days": 6,
+    "heading": [
+      "新月まで",
+      "あと6日"
+    ],
+    "time_label": "5時24分",
+    "waxing": false
+  },
+  "sky": {
+    "moon_sign": "蠍座",
+    "moon_line": "月は一日を通して蠍座にいます。",
+    "illumination": 30.1,
+    "planets": [
+      "月",
+      "冥王星"
+    ],
+    "aspect": "スクエア"
+  },
+  "calendar": "旧暦 11月25日　大安",
+  "headline": "白い紙に、今年の一文字。",
+  "reading": [
+    "蠍座の月が、心に残る言葉を照らします。",
+    "何度も浮かんでくる一文字を、紙の真ん中に。"
+  ],
+  "season": "一月二日の書き初め",
+  "season_lines": [
+    "年が明けて初めて、筆に墨を含ませる日。",
+    "昔は若水で墨をすり、恵方に向かって書きました。"
+  ],
+  "action": "飾らずに書いた字が、いちばん好き。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 41
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "day": "2027-01-13",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "52be1a95a66f8aa68f07bf9f56de699c532d6024404b909894ab5d3af4955c62",
+  "art_sha256": "328e8b0228220f6bc830e565e1b49c778d8e463910e3eaf221d7ec5a07fd19c6",
+  "moon": {
+    "event": "上弦",
+    "date": "2027-01-16",
+    "jst": "05:35",
+    "days": 3,
+    "heading": [
+      "上弦の月まで",
+      "あと3日"
+    ],
+    "time_label": "5時35分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "魚座",
+    "moon_line": "月は一日を通して魚座にいます。",
+    "illumination": 20.7,
+    "planets": [
+      "太陽",
+      "月"
+    ],
+    "aspect": "セクスタイル"
+  },
+  "calendar": "旧暦 12月6日　大安",
+  "headline": "季節の挨拶に、近況をひとつ。",
+  "reading": [
+    "太陽と月が調和し、素直に話しやすい日。",
+    "元気かなと思った人へ、短い便りを書いて。"
+  ],
+  "season": "寒中見舞い",
+  "season_lines": [
+    "松の内が明けてから、立春を迎える前までに、",
+    "寒い時期の相手の暮らしを気遣う便りです。"
+  ],
+  "action": "便箋に、窓から見える景色を添える。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}

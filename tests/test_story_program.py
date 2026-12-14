@@ -103,7 +103,7 @@ def test_stopped_slots_never_generate_or_publish(monkeypatch, tmp_path, slot, fo
     assert list(tmp_path.iterdir()) == []
 
 
-@pytest.mark.parametrize("target", ["2026-11-27", "2026-12-17", "2027-01-11"])
+@pytest.mark.parametrize("target", ["2026-11-27", "2026-12-01", "2026-12-14"])
 def test_daily_almanac_keeps_the_photo_after_the_trial(monkeypatch, tmp_path, target):
     from PIL import Image, ImageChops, ImageStat
     from backend.story_almanac import PHOTO_DAILY_DESIGN, PHOTO_TRIAL_ASSETS

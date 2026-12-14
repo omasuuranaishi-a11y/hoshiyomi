@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-24",
+  "design": "astrology_almanac_2026-12-15_illustrated",
+  "sha256": "74401ab5e5d5ceea2b8339797b7c743fac2fb2a559b41796e40ee04e3c3769cb",
+  "art_sha256": "4b23252d6bc2dde42c54180b4be70573e4b2e30ad664adb2d45be3ed1467af9f",
+  "moon": {
+    "event": "満月",
+    "date": "2026-12-24",
+    "jst": "10:28",
+    "days": 0,
+    "heading": [
+      "今日は",
+      "満月"
+    ],
+    "time_label": "10時28分",
+    "waxing": true
+  },
+  "sky": {
+    "moon_sign": "双子座",
+    "moon_line": "月は双子座から、06:59ごろ蟹座へ。",
+    "illumination": 99.9,
+    "planets": [
+      "月",
+      "水星"
+    ],
+    "aspect": "オポジション"
+  },
+  "calendar": "旧暦 11月16日　友引",
+  "headline": "クリスマスイブ、月明かりの帰り道。",
+  "reading": [
+    "蟹座の満月に、ふと思い浮かぶのは誰ですか。",
+    "今年うれしかったことを、一つ伝えてみて。"
+  ],
+  "season": "冬至の頃　イブの月の出",
+  "season_lines": [
+    "今年の満月の中で、地球にいちばん近い月。",
+    "東京では16時34分、東北東の空に昇ります。"
+  ],
+  "action": "「月がきれいだよ」と、ひと言贈る。",
+  "layout": {
+    "overlap_free": true,
+    "minimum_px": 34,
+    "body_px": 43
+  }
+}
